@@ -1,0 +1,90 @@
+*,ul{
+ padding: 0;
+ margin: 0;   
+}
+
+h4{
+    color: #000000;
+    font-size: 18px;
+    margin-left: 220px;
+    margin-top: -250px;
+    background-position: right;
+}
+
+body{
+    background-color: #f0f0f0;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+#specs{
+    list-style-type: none;
+    padding: 10px;
+    margin-top: -40px;
+    margin-left: 220px;
+    
+}
+
+img{
+    width: 200px;
+    height: auto;
+    margin-right: 10px;
+}
+
+button
+{
+    background-color: #39b03d;
+    color: white;
+    padding: 5px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: -10px;
+    margin-left: 220px;
+}
+#price{
+    color: #000000;
+    font-size: 25px;
+    font-weight: bold;
+    margin-left: 600px;
+    margin-top: -250px;
+    position: relative;
+}
+#offer{
+    color :#2b2b2b;
+    margin-left: 600px;
+    margin-top: -15px;
+    position: relative;
+    
+}
+
+#bank{
+    color: #2dad54;
+    font-size: 15px;
+    font-weight: lighter;
+    margin-left: 600px;
+    margin-top: -20px;
+}
+
+#review{
+    color: #666666;
+    font-size: 15px;
+    margin-left: 280px;
+    margin-top: -20px;
+}
+
+#fassured{
+    width: 70px;
+    margin-left: 700px;
+    top: -70px;
+    position: relative;
+}
+
+#compare{
+   
+    color: white;
+    padding: 5px 15px;
+    margin-top: ;
+    
+}
